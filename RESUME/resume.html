@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/styles.css">
+    <title>Jea Lim - Resume</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #e0eafc 0%, #cfdef3 100%);
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 750px;
+            margin: 40px auto;
+            background: #fff;
+            border-radius: 28px;
+            box-shadow: 0 8px 32px rgba(44, 62, 80, 0.13);
+            padding: 36px 32px 24px 32px;
+        }
+        header {
+            text-align: center;
+            background: linear-gradient(90deg, #4b86b4 0%, #adcbe3 100%);
+            color: #fff;
+            border-radius: 22px 22px 0 0;
+            margin: -36px -32px 32px -32px;
+            padding: 36px 0 24px 0;
+            box-shadow: 0 2px 8px rgba(44, 62, 80, 0.06);
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.7em;
+            letter-spacing: 1px;
+        }
+        header p {
+            margin: 10px 0 0 0;
+            font-size: 1.25em;
+            font-weight: 300;
+        }
+        .pdf-btn {
+            display: block;
+            margin: 20px auto 0 auto;
+            background: #2a4d69;
+            color: #fff;
+            border: none;
+            padding: 12px 28px;
+            border-radius: 14px;
+            cursor: pointer;
+            font-size: 1.1em;
+            font-weight: 500;
+            transition: background 0.3s, transform 0.2s;
+            box-shadow: 0 2px 8px rgba(44,62,80,0.07);
+        }
+        .pdf-btn:hover {
+            background: #4b86b4;
+            transform: translateY(-2px) scale(1.04);
+        }
+        section {
+            margin-bottom: 32px;
+            background: #f9fbfd;
+            border-radius: 18px;
+            padding: 28px 24px;
+            box-shadow: 0 2px 8px rgba(44, 62, 80, 0.04);
+        }
+        h2 {
+            color: #2a4d69;
+            margin-top: 0;
+            border-bottom: 2px solid #adcbe3;
+            padding-bottom: 8px;
+            border-radius: 6px;
+            font-size: 1.35em;
+            letter-spacing: 1px;
+        }
+        ul {
+            padding-left: 22px;
+        }
+        li {
+            margin-bottom: 10px;
+            font-size: 1.08em;
+        }
+        strong, em {
+            font-size: 1.08em;
+        }
+        button, .dropbtn {
+            background: #2a4d69;
+            color: #fff;
+            border: none;
+            padding: 10px 22px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 1em;
+            transition: background 0.3s, transform 0.2s;
+            margin-top: 10px;
+            box-shadow: 0 2px 8px rgba(44,62,80,0.07);
+        }
+        button:hover, .dropbtn:hover {
+            background: #4b86b4;
+            transform: translateY(-2px) scale(1.04);
+        }
+        .dropdown {
+            position: relative;
+            display: inline-block;
+            margin-top: 14px;
+        }
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #f9fbfd;
+            min-width: 260px;
+            box-shadow: 0px 8px 24px 0px rgba(44,62,80,0.10);
+            padding: 18px 20px;
+            z-index: 1;
+            border-radius: 14px;
+            top: 110%;
+            left: 0;
+            color: #2a4d69;
+            font-size: 1em;
+        }
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+        .portfolio-gallery {
+            display: flex;
+            gap: 18px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 18px;
+        }
+        .portfolio-gallery img {
+            border-radius: 16px;
+            box-shadow: 0 2px 12px rgba(44,62,80,0.10);
+            width: 180px;
+            height: 140px;
+            object-fit: cover;
+            background: #eaf1fb;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .portfolio-gallery img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 4px 24px rgba(44,62,80,0.18);
+        }
+        label {
+            font-weight: 500;
+            color: #2a4d69;
+            display: block;
+            margin-bottom: 4px;
+            margin-top: 10px;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 11px;
+            margin: 6px 0 16px 0;
+            border: 1.5px solid #adcbe3;
+            border-radius: 9px;
+            box-sizing: border-box;
+            font-size: 1em;
+            background: #f4f8fb;
+            transition: border 0.2s;
+        }
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: #4b86b4;
+            background: #fff;
+        }
+        textarea {
+            min-height: 70px;
+            resize: vertical;
+        }
+        #comment-section {
+            margin-top: 18px;
+            background: #eaf1fb;
+            border-radius: 12px;
+            padding: 14px 18px;
+            min-height: 40px;
+            box-shadow: 0 1px 4px rgba(44,62,80,0.04);
+        }
+        @media (max-width: 900px) {
+            .container {
+                max-width: 98vw;
+                padding: 16px 2vw;
+            }
+            section {
+                padding: 14px 2vw;
+            }
+            .portfolio-gallery {
+                flex-direction: column;
+                align-items: center;
+            }
+            .portfolio-gallery img {
+                width: 90vw;
+                height: 32vw;
+                max-width: 320px;
+                max-height: 200px;
+            }
+        }
+    </style>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+</head>
+<body>
+    <div class="container" id="resume-content">
+        <header>
+            <h1>Jellena Mae Y. Lim</h1>
+            <p>Aspiring 2D/3D Game Artist</p>
+        </header>
+
+        <button class="pdf-btn" id="download-pdf">Download as PDF</button>
+
+        <section id="about-me">
+            <h2>About Me</h2>
+            <p>I’m an IT student passionate about game development, specializing in pixel-art asset creation for indie games. I blend a love of art, literature, and design to visually tell stories and evoke emotion. I’ve created assets for personal games and participated in designing sprites, props, and environments using tools like Aseprite and Blender. My long‑term goal is to develop and launch my own indie game that combines technical skill and artistic storytelling.</p>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <strong>Precious High Academy</strong> 
+            <br>
+            <strong>Senior High School Diploma – STEM Strand</strong>
+            <br>
+            <em>September 2020 – June 2022</em>
+            <ul>
+            <li>Honor Graduate</li>
+            <li>Best in Research Award</li>
+            </ul>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <ul>
+                <li>Graphic Design</li>
+                <li>Visual Novel Development (Ren’Py scripting, storytelling, character art)</li>
+                <li>Pixel Art & Asset Creation (sprites, tilesets, UI elements)</li>
+            </ul>
+        </section>
+
+        <section id="projects">
+            <h2>Projects / Experience</h2>
+            <strong>Asset Creation</strong> – Freelance<br>
+            <em>May 2025 – August 2025</em>
+            <ul>
+                <li>Character Sprites</li>
+                <li>Character Designs</li>
+            </ul>
+            <div class="dropdown">
+                <button class="dropbtn">Details</button>
+                <div class="dropdown-content">
+                    <p>Files are confidential. For more information, contact me in Discord @k.aeji.</p>
+                </div>
+            </div>
+        </section>
+
+<section id="portfolio">
+    <h2>Portfolio</h2>
+    <div class="portfolio-gallery">
+        <img src="Portfolio/artportfolio01.png" alt="Portfolio Example 1" class="portfolio-thumb">
+        <img src="Portfolio/artportfolio02.png" alt="Portfolio Example 2" class="portfolio-thumb">
+        <img src="Portfolio/artportfolio03.png" alt="Portfolio Example 3" class="portfolio-thumb">
+    </div>
+    <div id="portfolio-modal" style="display:none; position:fixed; z-index:9999; left:0; top:0; width:100vw; height:100vh; background:rgba(30,40,60,0.85); align-items:center; justify-content:center;">
+        <span id="modal-close" style="position:absolute;top:32px;right:48px;font-size:2.5em;color:#fff;cursor:pointer;font-weight:bold;z-index:10001;">&times;</span>
+        <img id="modal-img" src="" alt="Full Portfolio" style="max-width:90vw;max-height:80vh;border-radius:18px;box-shadow:0 4px 32px #222;">
+    </div>
+</section>
+<script>
+    document.querySelectorAll('.portfolio-thumb').forEach(img => {
+        img.addEventListener('click', function() {
+            document.getElementById('modal-img').src = this.src;
+            document.getElementById('portfolio-modal').style.display = 'flex';
+        });
+    });
+    document.getElementById('modal-close').onclick = function() {
+        document.getElementById('portfolio-modal').style.display = 'none';
+        document.getElementById('modal-img').src = '';
+    };
+    document.getElementById('portfolio-modal').onclick = function(e) {
+        if (e.target === this) {
+            this.style.display = 'none';
+            document.getElementById('modal-img').src = '';
+        }
+    };
+</script>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <form id="contact-form">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" required></textarea>
+                <button type="submit">Send</button>
+            </form>
+        </section>
+
+        <section id="comments">
+            <h2>Comments</h2>
+            <form id="comment-form">
+                <label for="comment-name">Name:</label>
+                <input type="text" id="comment-name" name="comment-name" required>
+                <label for="comment">Comment:</label>
+                <textarea id="comment" name="comment" required></textarea>
+                <button type="submit">Submit Comment</button>
+            </form>
+            <div id="comment-section"></div>
+        </section>
+    </div>
+    <script>
+
+        document.getElementById('download-pdf').addEventListener('click', function () {
+            const resume = document.getElementById('resume-content');
+            html2canvas(resume).then(canvas => {
+                const imgData = canvas.toDataURL('image/png');
+                const pdf = new window.jspdf.jsPDF('p', 'pt', 'a4');
+                const pageWidth = pdf.internal.pageSize.getWidth();
+                const pageHeight = pdf.internal.pageSize.getHeight();
+                const imgWidth = pageWidth - 40;
+                const imgHeight = canvas.height * imgWidth / canvas.width;
+                pdf.addImage(imgData, 'PNG', 20, 20, imgWidth, imgHeight);
+                pdf.save('resume.pdf');
+            });
+        });
+    </script>
+    <script src="scripts/main.js"></script>

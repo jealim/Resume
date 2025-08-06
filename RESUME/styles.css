@@ -1,0 +1,140 @@
+body {
+    background: #f4f8fb;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+body > *:not(script) {
+    max-width: 700px;
+    margin: 24px auto;
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 4px 24px rgba(44, 62, 80, 0.08);
+    padding: 32px 28px;
+}
+
+header {
+    text-align: center;
+    background: linear-gradient(90deg, #4b86b4 0%, #adcbe3 100%);
+    color: #fff;
+    border-radius: 18px 18px 0 0;
+    margin-bottom: 0;
+    padding-bottom: 16px;
+    box-shadow: 0 2px 8px rgba(44, 62, 80, 0.06);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+    letter-spacing: 1px;
+}
+
+header p {
+    margin: 8px 0 0 0;
+    font-size: 1.2em;
+    font-weight: 300;
+}
+
+section {
+    margin-top: 24px;
+    margin-bottom: 24px;
+    background: #f9fbfd;
+    border-radius: 14px;
+    padding: 24px 20px;
+    box-shadow: 0 2px 8px rgba(44, 62, 80, 0.04);
+}
+
+h2 {
+    color: #2a4d69;
+    margin-top: 0;
+    border-bottom: 1.5px solid #adcbe3;
+    padding-bottom: 6px;
+    border-radius: 6px;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+button, .dropbtn {
+    background: #2a4d69;
+    color: #fff;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background 0.3s, transform 0.2s;
+    margin-top: 8px;
+}
+
+button:hover, .dropbtn:hover {
+    background: #4b86b4;
+    transform: translateY(-2px) scale(1.04);
+}
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+    margin-top: 12px;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9fbfd;
+    min-width: 240px;
+    box-shadow: 0px 8px 24px 0px rgba(44,62,80,0.10);
+    padding: 18px 20px;
+    z-index: 1;
+    border-radius: 12px;
+    top: 110%;
+    left: 0;
+    color: #2a4d69;
+    font-size: 1em;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 6px 0 16px 0;
+    border: 1.5px solid #adcbe3;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 1em;
+    background: #f4f8fb;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #4b86b4;
+    background: #fff;
+}
+
+#comment-section {
+    margin-top: 18px;
+    background: #eaf1fb;
+    border-radius: 10px;
+    padding: 12px 16px;
+    min-height: 40px;
+    box-shadow: 0 1px 4px rgba(44,62,80,0.04);
+}
+
+@media (max-width: 800px) {
+    body > *:not(script) {
+        max-width: 98vw;
+        padding: 18px 6vw;
+    }
+    section {
+        padding: 14px 4vw;
+    }
+}
